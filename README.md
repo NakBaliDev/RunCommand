@@ -85,9 +85,9 @@ Summon or hide the RunCommand++ window instantly from anywhere on your screen us
 - **OS:** Windows 7 or later (Windows 7 / 8 / 8.1 / 10 / 11)
 
 ### Installation
-1. Download the latest release from the [Releases](https://github.com/<USERNAME>/<REPO>/releases) page.
+1. Download the latest release from the [Releases](https://github.com/NakBaliDev/RunCmd/releases) page.
 2. Run the installer or extract the portable archive to a folder of your choice.
-3. Launch `RunCommand++.exe`.
+3. Launch `RunCmd.exe`.
 
 ---
 
@@ -116,7 +116,7 @@ Summon or hide the RunCommand++ window instantly from anywhere on your screen us
 
 ## 💬 Feedback & Bug Reports
 
-Have you found a bug or want to suggest a feature? Please open an [issue](https://github.com/<USERNAME>/<REPO>/issues) in this repository or visit [devatakom.web.id](https://devatakom.web.id).
+Have you found a bug or want to suggest a feature? Please open an [issue](https://github.com/NakBaliDev/RunCmd/issues) in this repository or visit [devatakom.web.id](https://devatakom.web.id).
 
 *(This repository is used for releases, documentation, and issue tracking only.)*
 
