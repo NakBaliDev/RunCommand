@@ -103,7 +103,7 @@ Summon or hide the RunCommand++ window instantly from anywhere on your screen us
      ```
 3. *(Optional)* Set custom **arguments** and a **working directory**.
 4. Select the desired **privilege level** (`Standard User`, `Administrator`, `SYSTEM`, or `TrustedInstaller`).
-5. Click **Run** to execute immediately, **Save to Favorites** for later, or **Create Shortcut (`.lnk`)** to export it for one-click access.
+5. Click **Run** to execute immediately, **Add to Favorites** for later, or **Create Shortcut (`.lnk`)** to export it for one-click access.
 
 ---
 
@@ -113,6 +113,23 @@ Summon or hide the RunCommand++ window instantly from anywhere on your screen us
 > Running processes as **`SYSTEM`** or **`TrustedInstaller`** bypasses standard Windows permission boundaries and can damage your operating system if misused. Only run trusted commands and applications under elevated privileges, and double-check paths, arguments, and registry changes before executing.
 
 ---
+
+## Donate
+
+If you find this project helpful and would like to support its continued development, consider buying me a coffee or making a donation via Ko-fi or PayPal.
+
+I am currently developing this project on a PC with an **Intel Pentium Dual E2180 @ 2.00 GHz** and **4 GB RAM**, which severely limits resources for building and testing across different platforms. Every contribution goes directly toward upgrading to a new PC so I can develop faster, run proper multi-platform tests, and keep maintaining this project reliably.
+
+<p align="left">
+  <a href="https://ko-fi.com/putudedy">
+    <img src="https://img.shields.io/badge/Ko--fi-Support%20on%20Ko--fi-FF5E5B?style=for-the-badge&logo=ko-fi&logoColor=white" alt="Support on Ko-fi" />
+  </a>
+  <a href="https://paypal.me/DedyAstra">
+    <img src="https://img.shields.io/badge/PayPal-Donate-00457C?style=for-the-badge&logo=paypal&logoColor=white" alt="Donate via PayPal" />
+  </a>
+</p>
+
+Not able to donate? Giving this repo a ⭐ star, reporting bugs, sharing feedback. Thank you for your support!
 
 ## 💬 Feedback & Bug Reports
 
