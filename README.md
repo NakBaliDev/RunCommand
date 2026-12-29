@@ -25,6 +25,12 @@ Developed by [**DevataKom**](https://devatakom.web.id)
 
 **RunCommand++** goes beyond launching standard commands and applications. It gives you full control over **execution privilege levels**, **favorite command management**, **command history**, and **instant `.lnk` shortcut creation** — all accessible from anywhere via a customizable global hotkey.
 
+> **Note:** RunCommand++ is **not open source**. This repository does not contain
+> the application's source code. It serves only as the official page for the
+> application. Downloads and information are provided through the
+> [Releases](../../releases) page and the
+> [official website](https://www.devatakom.web.id/runcommand/).
+
 <!-- Optional: Uncomment and replace with your own screenshot -->
 
 <div align="center">
