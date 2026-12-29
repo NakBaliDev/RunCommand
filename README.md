@@ -26,11 +26,11 @@ Developed by [**DevataKom**](https://devatakom.web.id)
 **RunCommand++** goes beyond launching standard commands and applications. It gives you full control over **execution privilege levels**, **favorite command management**, **command history**, and **instant `.lnk` shortcut creation** — all accessible from anywhere via a customizable global hotkey.
 
 <!-- Optional: Uncomment and replace with your own screenshot -->
-<!--
+
 <div align="center">
   <img src="docs/screenshot.png" alt="RunCommand++ Preview" width="720" />
 </div>
--->
+
 
 ---
 
